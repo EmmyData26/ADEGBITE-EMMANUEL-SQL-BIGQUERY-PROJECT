@@ -76,3 +76,6 @@ P.S:  In on-chain analytics, this crossover is a strong signal that the network 
 
 5. Conclusion
 The Ethereum ecosystem is driven by a predictable cycle of congestion and a clearly tiered social structure. By utilizing these four tasks, fintech-and-web-3 is now equipped with the data infrastructure to navigate the complexities of Web3 with precision and cost-efficiency.
+
+You can contact me via:
+Linkedin: https://linkedin.com/in/emmanueladegbite
